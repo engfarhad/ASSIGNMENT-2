@@ -71,20 +71,31 @@ nav{
       margin: 0 auto;
 }
 .content{
-height: 760px;
-background-color: #fbf6f6;
-text-align: center;
+    height: 760px;
+    background-color: #fbf6f6;
+    text-align: center;
     background-image: url('../assets/hero-bg.png');
     padding: 50px;
-
-
+    position: relative;
 }
 
 #button-top{
-    color: #30B868;
+    background-color: #30B868;
+    color: #ffffff;
     border-radius: 90px;
+    position: absolute;
+    right: 40%;
+    top: 10%;
 }
 
+#microphone{
+    width: 200;
+    height: 250px;
+    position: absolute;
+    right: 46%;
+    top: 19%;
+
+}
 .content button{
     padding:10px 20px ;
 }
@@ -100,6 +111,7 @@ text-align: center;
 .banner-image img{
     width: 300;
     height: 300;
+    position: relative;
 }
 
 
@@ -126,28 +138,10 @@ text-align: center;
     font-weight: 600;
     color: #f3f0f0;
 }
-.middel-content{
-    width: 1200px;
-   
-}
-
-section.main-div{
-    margin: 0 auto;
-}
-
-.middel-content{
-    max-width: 1360px;
-    margin: 0 auto;
-}
-
-
-
-
-
 
 
 .container{
-    width: 1600px;
+    max-width: 1600px;
    margin: 0 auto;
 }
 .about-content {
@@ -169,10 +163,6 @@ section.main-div{
     margin-bottom:20px;
     color: #ffffff;
 }
-
-
-
-
 
 #button-3{
      border-radius: 4px;
@@ -227,12 +217,6 @@ section.main-div{
     box-sizing: calc(60 60);
    
 }
-
-
-
-
-
-    
 .card-info{
    max-width: 1200px;
    height: 160px;
@@ -310,12 +294,15 @@ section.main-div{
     font-weight: 500px;
 }
 .Featured-artical{
- display: flex;
- justify-content: space-between;
- gap: 30px;
- color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    color: #ffffff;
 }
+
 .video-1{
+    border-radius: 25px;
+    background-color: #29183f;
     max-width: 380px;
     height: 440px;
    
@@ -437,7 +424,7 @@ footer{
 
 .footer-card{
     margin-bottom: 40px;
-    width: 544px;
+    max-width: 544px;
     display: flex;
     gap: 40px;
     justify-content: space-between;
@@ -457,5 +444,57 @@ footer{
 
 
 
+/*mobile divice*/
 
+@media screen and (max-width:576px) {
+
+    .nav-boder{
+
+    }
+    
+    
+    .menu{
+        display: none;
+    }
+ 
+    
+    .main-logo{
+        width: 137px;
+        height: 20px;
+        padding: 20;
+    }
+    
+    
+
+.about-content{
+    display: flex;
+    flex-direction: column;
+}
+.card-div{
+    grid-template-columns: 2 1fr;
+    gap: 10px;
+}
+
+.Why-Choose-TechWave{
+    display: flex;
+    flex-direction: column;
+}
+
+.Featured{
+    flex-direction: column;
+}
+
+.Featured-artical{
+    margin-left: 30px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+
+
+}
 
